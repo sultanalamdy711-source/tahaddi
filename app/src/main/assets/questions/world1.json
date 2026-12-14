@@ -1,0 +1,1554 @@
+[
+ {
+  "id": 1,
+  "type": "choice",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "السور والترتيب",
+  "question": "ما أول سورة في ترتيب المصحف؟",
+  "options": [
+   "الفاتحة",
+   "البقرة",
+   "الإخلاص",
+   "الناس"
+  ],
+  "answer": 0,
+  "explanation": "تبدأ المصاحف بسورة الفاتحة.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 2,
+  "type": "choice",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "السور والترتيب",
+  "question": "ما آخر سورة في ترتيب المصحف؟",
+  "options": [
+   "الفلق",
+   "الناس",
+   "الإخلاص",
+   "النصر"
+  ],
+  "answer": 1,
+  "explanation": "تُختم المصاحف بسورة الناس.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 3,
+  "type": "choice",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "السور والترتيب",
+  "question": "ما أطول سورة في القرآن الكريم؟",
+  "options": [
+   "آل عمران",
+   "النساء",
+   "البقرة",
+   "الأعراف"
+  ],
+  "answer": 2,
+  "explanation": "سورة البقرة هي الأطول، وآياتها ٢٨٦.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 4,
+  "type": "choice",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "السور والترتيب",
+  "question": "كم عدد سور القرآن الكريم؟",
+  "options": [
+   "١٠٠",
+   "١١٤",
+   "١٢٠",
+   "١٣٠"
+  ],
+  "answer": 1,
+  "explanation": "عدد السور ١١٤ سورة.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 5,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "السور والترتيب",
+  "question": "ما أقصر سورة في القرآن من حيث عدد الآيات؟",
+  "options": [
+   "الإخلاص",
+   "العصر",
+   "الكوثر",
+   "النصر"
+  ],
+  "answer": 2,
+  "explanation": "سورة الكوثر ثلاث آيات.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 6,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "السور والترتيب",
+  "question": "أي سورة جاء في الحديث الصحيح أنها تعدل ثلث القرآن؟",
+  "options": [
+   "الفاتحة",
+   "الإخلاص",
+   "الكافرون",
+   "الفلق"
+  ],
+  "answer": 1,
+  "explanation": "ثبت في صحيح البخاري أن سورة الإخلاص تعدل ثلث القرآن.",
+  "reference": "صحيح البخاري",
+  "disputed": false
+ },
+ {
+  "id": 7,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "آيات وتلاوة",
+  "question": "ما اسم أعظم آية في القرآن كما ورد في الحديث الصحيح؟",
+  "options": [
+   "آية الدَّين",
+   "آية النور",
+   "آية الكرسي",
+   "آية المباهلة"
+  ],
+  "answer": 2,
+  "explanation": "جاء في صحيح مسلم أنها آية الكرسي.",
+  "reference": "صحيح مسلم",
+  "disputed": false
+ },
+ {
+  "id": 8,
+  "type": "choice",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "السور والترتيب",
+  "question": "كم عدد أجزاء القرآن الكريم؟",
+  "options": [
+   "٢٠",
+   "٢٥",
+   "٣٠",
+   "٤٠"
+  ],
+  "answer": 2,
+  "explanation": "يُقسَّم القرآن إلى ثلاثين جزءًا.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 9,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "السور والترتيب",
+  "question": "أي سورة في القرآن لا تبدأ بالبسملة؟",
+  "options": [
+   "الأنفال",
+   "التوبة",
+   "يونس",
+   "هود"
+  ],
+  "answer": 1,
+  "explanation": "سورة التوبة هي التي لا تبدأ بالبسملة.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 10,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "السور والترتيب",
+  "question": "بأي اسم تُسمّى سورة الفاتحة أيضًا؟",
+  "options": [
+   "أم الكتاب",
+   "سنام القرآن",
+   "قلب القرآن",
+   "عروس القرآن"
+  ],
+  "answer": 0,
+  "explanation": "من أسمائها: أم الكتاب والسبع المثاني.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 11,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "آيات وتلاوة",
+  "question": "ما أول ما نزل من القرآن الكريم؟",
+  "options": [
+   "يا أيها المدثر",
+   "اقرأ باسم ربك الذي خلق",
+   "قل هو الله أحد",
+   "الحمد لله رب العالمين"
+  ],
+  "answer": 1,
+  "explanation": "نزلت أول آيات سورة العلق في غار حراء.",
+  "reference": "سورة العلق",
+  "disputed": false
+ },
+ {
+  "id": 12,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "السور والترتيب",
+  "question": "أي السور الآتية تحمل اسم نبيّنا محمد ﷺ؟",
+  "options": [
+   "الفتح",
+   "الأحزاب",
+   "محمد",
+   "الشورى"
+  ],
+  "answer": 2,
+  "explanation": "في القرآن سورة اسمها «محمد».",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 13,
+  "type": "choice",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "السور والترتيب",
+  "question": "أي السور الآتية سُمّيت باسم نبي؟",
+  "options": [
+   "الرعد",
+   "يوسف",
+   "النحل",
+   "الكهف"
+  ],
+  "answer": 1,
+  "explanation": "سورة يوسف سُمّيت باسم نبي الله يوسف عليه السلام.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 14,
+  "type": "choice",
+  "world": "world1",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "قصص الأنبياء",
+  "question": "ما السورة التي قُصَّت قصة نبي الله يوسف عليه السلام فيها كاملة؟",
+  "options": [
+   "هود",
+   "يوسف",
+   "الأنبياء",
+   "القصص"
+  ],
+  "answer": 1,
+  "explanation": "قصة يوسف عليه السلام جاءت كاملة في سورة يوسف.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 15,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "السور والترتيب",
+  "question": "ما السورة التي يُستحب قراءتها يوم الجمعة؟",
+  "options": [
+   "الكهف",
+   "الإخلاص",
+   "التوبة",
+   "العصر"
+  ],
+  "answer": 0,
+  "explanation": "وردت أحاديث في فضل قراءة سورة الكهف يوم الجمعة.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 16,
+  "type": "choice",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "آيات وتلاوة",
+  "question": "من الملك الذي نزل بالوحي على النبي ﷺ؟",
+  "options": [
+   "ميكائيل",
+   "إسرافيل",
+   "جبريل",
+   "مالك"
+  ],
+  "answer": 2,
+  "explanation": "الملك الموكل بالوحي هو جبريل عليه السلام.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 17,
+  "type": "choice",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "آيات وتلاوة",
+  "question": "بأي لغة نزل القرآن الكريم؟",
+  "options": [
+   "العبرية",
+   "العربية",
+   "السريانية",
+   "الفارسية"
+  ],
+  "answer": 1,
+  "explanation": "{إنا أنزلناه قرآنًا عربيًا}.",
+  "reference": "سورة يوسف: ٢",
+  "disputed": false
+ },
+ {
+  "id": 18,
+  "type": "choice",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "آيات وتلاوة",
+  "question": "في أي شهر نزل القرآن الكريم؟",
+  "options": [
+   "رجب",
+   "شعبان",
+   "رمضان",
+   "ذو الحجة"
+  ],
+  "answer": 2,
+  "explanation": "{شهر رمضان الذي أنزل فيه القرآن}.",
+  "reference": "سورة البقرة: ١٨٥",
+  "disputed": false
+ },
+ {
+  "id": 19,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "آيات وتلاوة",
+  "question": "في أي ليلة أُنزل القرآن الكريم؟",
+  "options": [
+   "ليلة القدر",
+   "ليلة الإسراء",
+   "ليلة عرفة",
+   "ليلة النصف من شعبان"
+  ],
+  "answer": 0,
+  "explanation": "{إنا أنزلناه في ليلة القدر}.",
+  "reference": "سورة القدر: ١",
+  "disputed": false
+ },
+ {
+  "id": 20,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "آيات وتلاوة",
+  "question": "ما اسم الغار الذي نزل فيه الوحي أول مرة؟",
+  "options": [
+   "غار ثور",
+   "غار حراء",
+   "غار الكهف",
+   "غار أحد"
+  ],
+  "answer": 1,
+  "explanation": "نزل الوحي أول مرة في غار حراء.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 21,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "السور والترتيب",
+  "question": "كم عدد آيات سورة الفاتحة؟",
+  "options": [
+   "٥",
+   "٦",
+   "٧",
+   "٨"
+  ],
+  "answer": 2,
+  "explanation": "سورة الفاتحة سبع آيات.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 22,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "السور والترتيب",
+  "question": "كم عدد آيات سورة الإخلاص؟",
+  "options": [
+   "٣",
+   "٤",
+   "٥",
+   "٦"
+  ],
+  "answer": 1,
+  "explanation": "سورة الإخلاص أربع آيات.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 23,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "السور والترتيب",
+  "question": "ما السورتان المسمّاتان بالمعوِّذتين؟",
+  "options": [
+   "الإخلاص والفلق",
+   "الفلق والناس",
+   "الناس والمسد",
+   "الكافرون والنصر"
+  ],
+  "answer": 1,
+  "explanation": "المعوّذتان: الفلق والناس.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 24,
+  "type": "choice",
+  "world": "world1",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "السور والترتيب",
+  "question": "ما اسم السورة الوحيدة التي سُمّيت باسم امرأة؟",
+  "options": [
+   "مريم",
+   "النساء",
+   "الطلاق",
+   "المجادلة"
+  ],
+  "answer": 0,
+  "explanation": "سورة مريم سُمّيت باسم مريم عليها السلام.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 25,
+  "type": "choice",
+  "world": "world1",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "قصص الأنبياء",
+  "question": "أي الأنبياء أكثر ذكرًا في القرآن الكريم؟",
+  "options": [
+   "نوح",
+   "موسى",
+   "عيسى",
+   "إبراهيم"
+  ],
+  "answer": 1,
+  "explanation": "موسى عليه السلام هو أكثر الأنبياء ذكرًا في القرآن.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 26,
+  "type": "choice",
+  "world": "world1",
+  "level": 4,
+  "difficulty": 4,
+  "topic": "آيات وتلاوة",
+  "question": "كم مرة ورد اسم «محمد» في القرآن الكريم؟",
+  "options": [
+   "مرة واحدة",
+   "٤ مرات",
+   "١٠ مرات",
+   "٢٥ مرة"
+  ],
+  "answer": 1,
+  "explanation": "ورد في آل عمران والأحزاب ومحمد والفتح.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 27,
+  "type": "choice",
+  "world": "world1",
+  "level": 4,
+  "difficulty": 4,
+  "topic": "السور والترتيب",
+  "question": "ما آخر سورة نزلت كاملة بحسب ما رواه ابن عباس رضي الله عنهما؟",
+  "options": [
+   "النصر",
+   "الإخلاص",
+   "العصر",
+   "الفلق"
+  ],
+  "answer": 0,
+  "explanation": "روى مسلم عن ابن عباس أن آخر سورة نزلت جميعًا هي سورة النصر.",
+  "reference": "صحيح مسلم",
+  "disputed": false
+ },
+ {
+  "id": 28,
+  "type": "choice",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "قصص الأنبياء",
+  "question": "من النبي الذي ابتلعه الحوت؟",
+  "options": [
+   "يونس",
+   "إلياس",
+   "صالح",
+   "هود"
+  ],
+  "answer": 0,
+  "explanation": "{وذا النون إذ ذهب مغاضبًا}.",
+  "reference": "سورة الأنبياء",
+  "disputed": false
+ },
+ {
+  "id": 29,
+  "type": "choice",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "قصص الأنبياء",
+  "question": "من النبي الذي جُعلت النار عليه بردًا وسلامًا؟",
+  "options": [
+   "نوح",
+   "إبراهيم",
+   "موسى",
+   "لوط"
+  ],
+  "answer": 1,
+  "explanation": "{قلنا يا نار كوني بردًا وسلامًا على إبراهيم}.",
+  "reference": "سورة الأنبياء: ٦٩",
+  "disputed": false
+ },
+ {
+  "id": 30,
+  "type": "choice",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "قصص الأنبياء",
+  "question": "من النبي الذي كلّمه الله تكليمًا؟",
+  "options": [
+   "موسى",
+   "عيسى",
+   "يحيى",
+   "زكريا"
+  ],
+  "answer": 0,
+  "explanation": "{وكلّم الله موسى تكليمًا}.",
+  "reference": "سورة النساء: ١٦٤",
+  "disputed": false
+ },
+ {
+  "id": 31,
+  "type": "choice",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "قصص الأنبياء",
+  "question": "من النبي الذي صنع السفينة بأمر الله؟",
+  "options": [
+   "هود",
+   "نوح",
+   "صالح",
+   "شعيب"
+  ],
+  "answer": 1,
+  "explanation": "{واصنع الفلك بأعيننا ووحينا}.",
+  "reference": "سورة هود",
+  "disputed": false
+ },
+ {
+  "id": 32,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "قصص الأنبياء",
+  "question": "من النبي الذي سخّر الله له الريح والجن والطير؟",
+  "options": [
+   "داود",
+   "سليمان",
+   "يوسف",
+   "إدريس"
+  ],
+  "answer": 1,
+  "explanation": "سخّر الله لسليمان عليه السلام الريح والجن.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 33,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "قصص الأنبياء",
+  "question": "من النبي الذي أُنزل عليه الزبور؟",
+  "options": [
+   "موسى",
+   "عيسى",
+   "داود",
+   "هارون"
+  ],
+  "answer": 2,
+  "explanation": "{وآتينا داود زبورًا}.",
+  "reference": "سورة النساء: ١٦٣",
+  "disputed": false
+ },
+ {
+  "id": 34,
+  "type": "choice",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "قصص الأنبياء",
+  "question": "على أي نبي أُنزل الإنجيل؟",
+  "options": [
+   "عيسى",
+   "موسى",
+   "إبراهيم",
+   "يحيى"
+  ],
+  "answer": 0,
+  "explanation": "أُنزل الإنجيل على عيسى عليه السلام.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 35,
+  "type": "choice",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "قصص الأنبياء",
+  "question": "على أي نبي أُنزلت التوراة؟",
+  "options": [
+   "داود",
+   "موسى",
+   "عيسى",
+   "يوسف"
+  ],
+  "answer": 1,
+  "explanation": "أُنزلت التوراة على موسى عليه السلام.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 36,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "قصص الأنبياء",
+  "question": "من النبي الذي اشتهر بالصبر على البلاء والمرض؟",
+  "options": [
+   "أيوب",
+   "يحيى",
+   "إسماعيل",
+   "شعيب"
+  ],
+  "answer": 0,
+  "explanation": "{إنا وجدناه صابرًا نعم العبد}.",
+  "reference": "سورة ص: ٤٤",
+  "disputed": false
+ },
+ {
+  "id": 37,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "قصص الأنبياء",
+  "question": "من النبي الذي أُلقي في البئر وهو صغير؟",
+  "options": [
+   "يعقوب",
+   "يوسف",
+   "إسحاق",
+   "يونس"
+  ],
+  "answer": 1,
+  "explanation": "ألقاه إخوته في الجب كما في سورة يوسف.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 38,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "قصص الأنبياء",
+  "question": "من الذي يُعدّ أبا الأنبياء؟",
+  "options": [
+   "نوح",
+   "إبراهيم",
+   "آدم",
+   "يعقوب"
+  ],
+  "answer": 1,
+  "explanation": "يُلقّب إبراهيم عليه السلام بأبي الأنبياء.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 39,
+  "type": "choice",
+  "world": "world1",
+  "level": 4,
+  "difficulty": 4,
+  "topic": "قصص الأنبياء",
+  "question": "أي الأنبياء الآتية ليس من أولي العزم؟",
+  "options": [
+   "نوح",
+   "إبراهيم",
+   "موسى",
+   "يونس"
+  ],
+  "answer": 3,
+  "explanation": "أولو العزم: نوح وإبراهيم وموسى وعيسى ومحمد عليهم الصلاة والسلام.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 40,
+  "type": "choice",
+  "world": "world1",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "قصص الأنبياء",
+  "question": "كم عدد الأنبياء المذكورين بأسمائهم في القرآن الكريم؟",
+  "options": [
+   "١٠",
+   "٢٥",
+   "٤٠",
+   "٥٠"
+  ],
+  "answer": 1,
+  "explanation": "المشهور أن المذكورين بأسمائهم خمسة وعشرون نبيًا.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 41,
+  "type": "choice",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "قصص الأنبياء",
+  "question": "ما اسم أول بشر وأول نبي؟",
+  "options": [
+   "آدم",
+   "إدريس",
+   "نوح",
+   "شيث"
+  ],
+  "answer": 0,
+  "explanation": "آدم عليه السلام أبو البشر.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 42,
+  "type": "choice",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "قصص الأنبياء",
+  "question": "من خاتم الأنبياء والمرسلين؟",
+  "options": [
+   "عيسى",
+   "محمد",
+   "موسى",
+   "إبراهيم"
+  ],
+  "answer": 1,
+  "explanation": "{ولكن رسول الله وخاتم النبيين}.",
+  "reference": "سورة الأحزاب: ٤٠",
+  "disputed": false
+ },
+ {
+  "id": 43,
+  "type": "choice",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "قصص الأنبياء",
+  "question": "ما اسم أمّ عيسى عليه السلام؟",
+  "options": [
+   "آسية",
+   "مريم",
+   "هاجر",
+   "سارة"
+  ],
+  "answer": 1,
+  "explanation": "هي مريم بنت عمران عليها السلام.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 44,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "السور والترتيب",
+  "question": "في أي سورة وردت قصة أصحاب الفيل؟",
+  "options": [
+   "الفيل",
+   "الكهف",
+   "الفجر",
+   "قريش"
+  ],
+  "answer": 0,
+  "explanation": "{ألم تر كيف فعل ربك بأصحاب الفيل}.",
+  "reference": "سورة الفيل",
+  "disputed": false
+ },
+ {
+  "id": 45,
+  "type": "choice",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "السور والترتيب",
+  "question": "في أي سورة وردت قصة أصحاب الكهف؟",
+  "options": [
+   "مريم",
+   "الكهف",
+   "الأنبياء",
+   "يس"
+  ],
+  "answer": 1,
+  "explanation": "سورة الكهف.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 46,
+  "type": "choice",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "السور والترتيب",
+  "question": "أي سورة فيها قوله تعالى: {وَإِذْ قَالَ لُقْمَانُ لِابْنِهِ}؟",
+  "options": [
+   "لقمان",
+   "يوسف",
+   "النمل",
+   "الحجرات"
+  ],
+  "answer": 0,
+  "explanation": "سورة لقمان.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 47,
+  "type": "truefalse",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "السور والترتيب",
+  "question": "القرآن الكريم مقسَّم إلى ثلاثين جزءًا.",
+  "answer": true,
+  "explanation": "يُقسَّم القرآن إلى ثلاثين جزءًا.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 48,
+  "type": "truefalse",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "السور والترتيب",
+  "question": "تبدأ سورة التوبة بالبسملة.",
+  "answer": false,
+  "explanation": "سورة التوبة هي السورة الوحيدة التي لا تبدأ بالبسملة.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 49,
+  "type": "truefalse",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "السور والترتيب",
+  "question": "عدد سور القرآن الكريم ١١٤ سورة.",
+  "answer": true,
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 50,
+  "type": "truefalse",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "السور والترتيب",
+  "question": "سورة الكوثر هي أطول سورة في القرآن.",
+  "answer": false,
+  "explanation": "أطول سورة هي البقرة، والكوثر من أقصر السور.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 51,
+  "type": "truefalse",
+  "world": "world1",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "آيات وتلاوة",
+  "question": "نزل القرآن الكريم مفرَّقًا على مدى نحو ثلاث وعشرين سنة.",
+  "answer": true,
+  "explanation": "نزل منجَّمًا بحسب الوقائع والأحداث.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 52,
+  "type": "truefalse",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "آيات وتلاوة",
+  "question": "لُقِّب جبريل عليه السلام في القرآن بالروح الأمين.",
+  "answer": true,
+  "explanation": "{نزل به الروح الأمين}.",
+  "reference": "سورة الشعراء: ١٩٣",
+  "disputed": false
+ },
+ {
+  "id": 53,
+  "type": "truefalse",
+  "world": "world1",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "السور والترتيب",
+  "question": "سورة البقرة سورة مكية.",
+  "answer": false,
+  "explanation": "سورة البقرة مدنية.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 54,
+  "type": "truefalse",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "السور والترتيب",
+  "question": "تبدأ سورة الإخلاص بقوله تعالى: {قل هو الله أحد}.",
+  "answer": true,
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 55,
+  "type": "truefalse",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "السور والترتيب",
+  "question": "يوجد في القرآن سورة اسمها «الشمس».",
+  "answer": true,
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 56,
+  "type": "truefalse",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "السور والترتيب",
+  "question": "يوجد في القرآن سورة اسمها «الجن».",
+  "answer": true,
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 57,
+  "type": "truefalse",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "السور والترتيب",
+  "question": "يوجد في القرآن سورة اسمها «الإنس».",
+  "answer": false,
+  "explanation": "الموجود هو سورة «الجن» وسورة «الناس».",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 58,
+  "type": "truefalse",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "آيات وتلاوة",
+  "question": "آية الكرسي في سورة آل عمران.",
+  "answer": false,
+  "explanation": "آية الكرسي في سورة البقرة.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 59,
+  "type": "truefalse",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "آيات وتلاوة",
+  "question": "أول ما نزل من القرآن هو قوله تعالى: {اقرأ باسم ربك الذي خلق}.",
+  "answer": true,
+  "explanation": "",
+  "reference": "سورة العلق",
+  "disputed": false
+ },
+ {
+  "id": 60,
+  "type": "truefalse",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "آيات وتلاوة",
+  "question": "حُفظ القرآن الكريم من التحريف بوعد من الله تعالى.",
+  "answer": true,
+  "explanation": "{إنا نحن نزلنا الذكر وإنا له لحافظون}.",
+  "reference": "سورة الحجر: ٩",
+  "disputed": false
+ },
+ {
+  "id": 61,
+  "type": "truefalse",
+  "world": "world1",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "قصص الأنبياء",
+  "question": "ذُكر اسم نبي الله موسى عليه السلام في القرآن أكثر من اسم أي نبي آخر.",
+  "answer": true,
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 62,
+  "type": "fill",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "آيات وتلاوة",
+  "question": "{قُلْ هُوَ اللَّهُ ___}",
+  "accepted": [
+   "أحد"
+  ],
+  "explanation": "",
+  "reference": "سورة الإخلاص: ١",
+  "disputed": false
+ },
+ {
+  "id": 63,
+  "type": "fill",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "آيات وتلاوة",
+  "question": "{الْحَمْدُ لِلَّهِ رَبِّ ___}",
+  "accepted": [
+   "العالمين"
+  ],
+  "explanation": "",
+  "reference": "سورة الفاتحة: ٢",
+  "disputed": false
+ },
+ {
+  "id": 64,
+  "type": "fill",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "آيات وتلاوة",
+  "question": "{إِنَّا أَعْطَيْنَاكَ ___}",
+  "accepted": [
+   "الكوثر"
+  ],
+  "explanation": "",
+  "reference": "سورة الكوثر: ١",
+  "disputed": false
+ },
+ {
+  "id": 65,
+  "type": "fill",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "آيات وتلاوة",
+  "question": "{إِيَّاكَ نَعْبُدُ وَإِيَّاكَ ___}",
+  "accepted": [
+   "نستعين"
+  ],
+  "explanation": "",
+  "reference": "سورة الفاتحة: ٥",
+  "disputed": false
+ },
+ {
+  "id": 66,
+  "type": "fill",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "آيات وتلاوة",
+  "question": "{مَالِكِ يَوْمِ ___}",
+  "accepted": [
+   "الدين"
+  ],
+  "explanation": "",
+  "reference": "سورة الفاتحة: ٤",
+  "disputed": false
+ },
+ {
+  "id": 67,
+  "type": "fill",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "آيات وتلاوة",
+  "question": "{اهْدِنَا الصِّرَاطَ ___}",
+  "accepted": [
+   "المستقيم"
+  ],
+  "explanation": "",
+  "reference": "سورة الفاتحة: ٦",
+  "disputed": false
+ },
+ {
+  "id": 68,
+  "type": "fill",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "آيات وتلاوة",
+  "question": "{اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ ___}",
+  "accepted": [
+   "القيوم"
+  ],
+  "explanation": "",
+  "reference": "سورة البقرة: ٢٥٥",
+  "disputed": false
+ },
+ {
+  "id": 69,
+  "type": "fill",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "آيات وتلاوة",
+  "question": "{فَإِنَّ مَعَ الْعُسْرِ ___}",
+  "accepted": [
+   "يسرا",
+   "يسراً"
+  ],
+  "explanation": "",
+  "reference": "سورة الشرح: ٥",
+  "disputed": false
+ },
+ {
+  "id": 70,
+  "type": "fill",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "آيات وتلاوة",
+  "question": "{وَلَقَدْ يَسَّرْنَا الْقُرْآنَ لِلذِّكْرِ فَهَلْ مِن ___}",
+  "accepted": [
+   "مدكر"
+  ],
+  "explanation": "",
+  "reference": "سورة القمر: ١٧",
+  "disputed": false
+ },
+ {
+  "id": 71,
+  "type": "fill",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "آيات وتلاوة",
+  "question": "{وَالْعَصْرِ إِنَّ الْإِنسَانَ لَفِي ___}",
+  "accepted": [
+   "خسر"
+  ],
+  "explanation": "",
+  "reference": "سورة العصر: ١-٢",
+  "disputed": false
+ },
+ {
+  "id": 72,
+  "type": "fill",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "آيات وتلاوة",
+  "question": "{إِذَا جَاءَ نَصْرُ اللَّهِ وَ___}",
+  "accepted": [
+   "الفتح"
+  ],
+  "explanation": "",
+  "reference": "سورة النصر: ١",
+  "disputed": false
+ },
+ {
+  "id": 73,
+  "type": "fill",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "آيات وتلاوة",
+  "question": "{لَمْ يَلِدْ وَلَمْ ___}",
+  "accepted": [
+   "يولد"
+  ],
+  "explanation": "",
+  "reference": "سورة الإخلاص: ٣",
+  "disputed": false
+ },
+ {
+  "id": 74,
+  "type": "fill",
+  "world": "world1",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "آيات وتلاوة",
+  "question": "{وَمَا خَلَقْتُ الْجِنَّ وَالْإِنسَ إِلَّا ___}",
+  "accepted": [
+   "ليعبدون"
+  ],
+  "explanation": "",
+  "reference": "سورة الذاريات: ٥٦",
+  "disputed": false
+ },
+ {
+  "id": 75,
+  "type": "fill",
+  "world": "world1",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "آيات وتلاوة",
+  "question": "{وَرَتِّلِ الْقُرْآنَ ___}",
+  "accepted": [
+   "ترتيلا",
+   "ترتيلاً"
+  ],
+  "explanation": "",
+  "reference": "سورة المزمل: ٤",
+  "disputed": false
+ },
+ {
+  "id": 76,
+  "type": "fill",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "آيات وتلاوة",
+  "question": "{قُلْ أَعُوذُ بِرَبِّ ___} (سورة الفلق)",
+  "accepted": [
+   "الفلق"
+  ],
+  "explanation": "",
+  "reference": "سورة الفلق: ١",
+  "disputed": false
+ },
+ {
+  "id": 77,
+  "type": "text",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "السور والترتيب",
+  "question": "ما اسم أول سورة في المصحف؟",
+  "accepted": [
+   "الفاتحة",
+   "سورة الفاتحة"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 78,
+  "type": "text",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "السور والترتيب",
+  "question": "ما اسم السورة التي تُسمّى أم الكتاب؟",
+  "accepted": [
+   "الفاتحة",
+   "سورة الفاتحة"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 79,
+  "type": "text",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "آيات وتلاوة",
+  "question": "ما اسم الملك الموكَّل بالوحي؟",
+  "accepted": [
+   "جبريل",
+   "جبريل عليه السلام"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 80,
+  "type": "text",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "السور والترتيب",
+  "question": "ما اسم أطول سورة في القرآن؟",
+  "accepted": [
+   "البقرة",
+   "سورة البقرة"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 81,
+  "type": "text",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "السور والترتيب",
+  "question": "ما اسم السورة التي تعدل ثلث القرآن؟",
+  "accepted": [
+   "الإخلاص",
+   "سورة الإخلاص"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 82,
+  "type": "text",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "السور والترتيب",
+  "question": "ما اسم آخر سورة في المصحف؟",
+  "accepted": [
+   "الناس",
+   "سورة الناس"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 83,
+  "type": "text",
+  "world": "world1",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "آيات وتلاوة",
+  "question": "في أي شهر نزل القرآن؟",
+  "accepted": [
+   "رمضان",
+   "شهر رمضان"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 84,
+  "type": "text",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "آيات وتلاوة",
+  "question": "ما اسم الغار الذي نزل فيه الوحي أول مرة؟",
+  "accepted": [
+   "حراء",
+   "غار حراء"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 85,
+  "type": "text",
+  "world": "world1",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "السور والترتيب",
+  "question": "ما اسم السورة الوحيدة التي سُمّيت باسم امرأة؟",
+  "accepted": [
+   "مريم",
+   "سورة مريم"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 86,
+  "type": "text",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "قصص الأنبياء",
+  "question": "ما اسم النبي الذي ابتلعه الحوت؟",
+  "accepted": [
+   "يونس",
+   "يونس عليه السلام",
+   "ذو النون"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 87,
+  "type": "order",
+  "world": "world1",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "السور والترتيب",
+  "question": "رتّب السور بحسب ترتيبها في المصحف.",
+  "items": [
+   "الفاتحة",
+   "البقرة",
+   "آل عمران",
+   "النساء",
+   "المائدة"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 88,
+  "type": "order",
+  "world": "world1",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "السور والترتيب",
+  "question": "رتّب السور بحسب ترتيبها في المصحف.",
+  "items": [
+   "الكافرون",
+   "النصر",
+   "المسد",
+   "الإخلاص",
+   "الفلق"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 89,
+  "type": "order",
+  "world": "world1",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "السور والترتيب",
+  "question": "رتّب السور بحسب ترتيبها في المصحف.",
+  "items": [
+   "الأنعام",
+   "الأعراف",
+   "الأنفال",
+   "التوبة",
+   "يونس"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 90,
+  "type": "order",
+  "world": "world1",
+  "level": 4,
+  "difficulty": 4,
+  "topic": "السور والترتيب",
+  "question": "رتّب السور بحسب ترتيبها في المصحف.",
+  "items": [
+   "الكهف",
+   "مريم",
+   "طه",
+   "الأنبياء",
+   "الحج"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 91,
+  "type": "order",
+  "world": "world1",
+  "level": 4,
+  "difficulty": 4,
+  "topic": "السور والترتيب",
+  "question": "رتّب السور بحسب ترتيبها في المصحف.",
+  "items": [
+   "يوسف",
+   "الرعد",
+   "إبراهيم",
+   "الحجر",
+   "النحل"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ }
+]

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/bg_dark</item>
+        <item name="android:statusBarColor">@color/bg_dark</item>
+        <item name="android:navigationBarColor">@color/bg_dark</item>
+        <item name="colorAccent">@color/gold</item>
+        <item name="alertDialogTheme">@style/AppDialog</item>
+    </style>
+    <style name="AppDialog" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="colorAccent">@color/bg_teal</item>
+    </style>
+</resources>

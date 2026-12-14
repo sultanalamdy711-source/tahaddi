@@ -1,0 +1,973 @@
+[
+ {
+  "id": 1,
+  "type": "choice",
+  "world": "world3",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "أذكار اليوم",
+  "question": "ماذا يقول المسلم عند بدء الطعام؟",
+  "options": [
+   "بسم الله",
+   "الحمد لله",
+   "سبحان الله",
+   "أستغفر الله"
+  ],
+  "answer": 0,
+  "explanation": "التسمية عند الأكل سنة.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 2,
+  "type": "choice",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أذكار اليوم",
+  "question": "أي ذكر يقال بعد الانتهاء من الطعام؟",
+  "options": [
+   "الحمد لله الذي أطعمنا وسقانا وجعلنا مسلمين",
+   "بسم الله توكلت على الله",
+   "غفرانك",
+   "اللهم افتح لي أبواب رحمتك"
+  ],
+  "answer": 0,
+  "explanation": "رواه أبو داود والترمذي.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 3,
+  "type": "choice",
+  "world": "world3",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "أذكار اليوم",
+  "question": "ماذا يقول المسلم عند الاستيقاظ من النوم؟",
+  "options": [
+   "الحمد لله الذي أحيانا بعد ما أماتنا وإليه النشور",
+   "باسمك اللهم أموت وأحيا",
+   "سبحان الله العظيم",
+   "لا إله إلا الله وحده"
+  ],
+  "answer": 0,
+  "explanation": "رواه البخاري.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 4,
+  "type": "choice",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أذكار اليوم",
+  "question": "ماذا يقول المسلم عند النوم؟",
+  "options": [
+   "باسمك اللهم أموت وأحيا",
+   "الحمد لله الذي أحيانا",
+   "غفرانك",
+   "حسبنا الله ونعم الوكيل"
+  ],
+  "answer": 0,
+  "explanation": "رواه البخاري.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 5,
+  "type": "choice",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أذكار اليوم",
+  "question": "ماذا يقول من خرج من بيته؟",
+  "options": [
+   "بسم الله توكلت على الله ولا حول ولا قوة إلا بالله",
+   "غفرانك",
+   "اللهم صل على محمد",
+   "أستغفر الله"
+  ],
+  "answer": 0,
+  "explanation": "رواه أبو داود والترمذي.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 6,
+  "type": "choice",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أذكار اليوم",
+  "question": "ماذا يقول من دخل المسجد؟",
+  "options": [
+   "اللهم افتح لي أبواب رحمتك",
+   "اللهم إني أسألك من فضلك",
+   "غفرانك",
+   "بسم الله"
+  ],
+  "answer": 0,
+  "explanation": "رواه مسلم.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 7,
+  "type": "choice",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أذكار اليوم",
+  "question": "ماذا يقول من خرج من المسجد؟",
+  "options": [
+   "اللهم إني أسألك من فضلك",
+   "اللهم افتح لي أبواب رحمتك",
+   "الحمد لله",
+   "سبحان الله"
+  ],
+  "answer": 0,
+  "explanation": "رواه مسلم.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 8,
+  "type": "choice",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أذكار اليوم",
+  "question": "ماذا يقول من خرج من الخلاء؟",
+  "options": [
+   "غفرانك",
+   "بسم الله",
+   "الحمد لله رب العالمين",
+   "اللهم صل على محمد"
+  ],
+  "answer": 0,
+  "explanation": "رواه أبو داود والترمذي.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 9,
+  "type": "choice",
+  "world": "world3",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "أذكار اليوم",
+  "question": "ماذا يقول من دخل الخلاء؟",
+  "options": [
+   "بسم الله، اللهم إني أعوذ بك من الخبث والخبائث",
+   "غفرانك",
+   "الحمد لله",
+   "سبحان الله وبحمده"
+  ],
+  "answer": 0,
+  "explanation": "رواه البخاري ومسلم.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 10,
+  "type": "choice",
+  "world": "world3",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "أذكار اليوم",
+  "question": "بماذا يجيب من سمع العاطس يقول «الحمد لله»؟",
+  "options": [
+   "يرحمك الله",
+   "سبحان الله",
+   "لا حول ولا قوة إلا بالله",
+   "جزاك الله خيرًا"
+  ],
+  "answer": 0,
+  "explanation": "رواه البخاري.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 11,
+  "type": "choice",
+  "world": "world3",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "أذكار اليوم",
+  "question": "ماذا يقول العاطس بعد أن يُشمَّت؟",
+  "options": [
+   "يهديكم الله ويصلح بالكم",
+   "بسم الله",
+   "غفرانك",
+   "حسبي الله"
+  ],
+  "answer": 0,
+  "explanation": "رواه الترمذي.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 12,
+  "type": "choice",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أذكار اليوم",
+  "question": "ماذا يقول المسلم لمن أسدى إليه معروفًا؟",
+  "options": [
+   "جزاك الله خيرًا",
+   "غفرانك",
+   "سبحان الله",
+   "أستغفر الله"
+  ],
+  "answer": 0,
+  "explanation": "ورد في حديث الترمذي.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 13,
+  "type": "choice",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أذكار اليوم",
+  "question": "ماذا يقول المسلم عندما يغضب؟",
+  "options": [
+   "أعوذ بالله من الشيطان الرجيم",
+   "سبحان الله",
+   "الحمد لله",
+   "بسم الله"
+  ],
+  "answer": 0,
+  "explanation": "رواه البخاري ومسلم.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 14,
+  "type": "choice",
+  "world": "world3",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "أذكار اليوم",
+  "question": "ماذا يقال عند نزول المطر؟",
+  "options": [
+   "اللهم صيبًا نافعًا",
+   "غفرانك",
+   "اللهم افتح لي أبواب رحمتك",
+   "بسم الله"
+  ],
+  "answer": 0,
+  "explanation": "رواه البخاري.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 15,
+  "type": "choice",
+  "world": "world3",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "أذكار اليوم",
+  "question": "ماذا يقال لزيارة المريض؟",
+  "options": [
+   "لا بأس طهور إن شاء الله",
+   "غفرانك",
+   "اللهم صل على محمد",
+   "حسبنا الله ونعم الوكيل"
+  ],
+  "answer": 0,
+  "explanation": "رواه البخاري.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 16,
+  "type": "choice",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أذكار اليوم",
+  "question": "ما الذكر الذي يقال بعد الصلاة ثلاث مرات؟",
+  "options": [
+   "أستغفر الله",
+   "سبحان الله",
+   "الحمد لله",
+   "الله أكبر"
+  ],
+  "answer": 0,
+  "explanation": "رواه مسلم.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 17,
+  "type": "choice",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أذكار اليوم",
+  "question": "كم مرة يُسبَّح بعد الصلاة في الذكر المأثور؟",
+  "options": [
+   "٣",
+   "١٠",
+   "٣٣",
+   "١٠٠"
+  ],
+  "answer": 2,
+  "explanation": "سبحان الله ٣٣، والحمد لله ٣٣، والله أكبر ٣٣ أو ٣٤.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 18,
+  "type": "choice",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "فضائل الذكر",
+  "question": "أي ذكر يصفه النبي ﷺ بأنه كنز من كنوز الجنة؟",
+  "options": [
+   "لا حول ولا قوة إلا بالله",
+   "بسم الله",
+   "أستغفر الله",
+   "غفرانك"
+  ],
+  "answer": 0,
+  "explanation": "رواه البخاري ومسلم.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 19,
+  "type": "choice",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "فضائل الذكر",
+  "question": "أي الكلمتين خفيفتان على اللسان ثقيلتان في الميزان حبيبتان إلى الرحمن؟",
+  "options": [
+   "سبحان الله وبحمده سبحان الله العظيم",
+   "بسم الله الرحمن الرحيم",
+   "لا إله إلا الله وحدها",
+   "اللهم صل وسلم"
+  ],
+  "answer": 0,
+  "explanation": "رواه البخاري ومسلم.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 20,
+  "type": "choice",
+  "world": "world3",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "أذكار اليوم",
+  "question": "ما الذكر الذي يقال عند ركوب الدابة أو وسيلة السفر وفيه {وما كنا له مقرنين}؟",
+  "options": [
+   "سبحان الذي سخر لنا هذا",
+   "غفرانك",
+   "اللهم افتح لي",
+   "بسم الله فقط"
+  ],
+  "answer": 0,
+  "explanation": "{سبحان الذي سخر لنا هذا وما كنا له مقرنين}.",
+  "reference": "سورة الزخرف: ١٣",
+  "disputed": false
+ },
+ {
+  "id": 21,
+  "type": "choice",
+  "world": "world3",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "أذكار اليوم",
+  "question": "ما أول ما يقوله المسلم عند الوضوء؟",
+  "options": [
+   "بسم الله",
+   "الحمد لله",
+   "غفرانك",
+   "اللهم صل على محمد"
+  ],
+  "answer": 0,
+  "explanation": "التسمية على الوضوء.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 22,
+  "type": "choice",
+  "world": "world3",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "فضائل الذكر",
+  "question": "كم ركعة تُصلّى لصلاة الاستخارة؟",
+  "options": [
+   "١",
+   "٢",
+   "٣",
+   "٤"
+  ],
+  "answer": 1,
+  "explanation": "ركعتان من غير الفريضة ثم دعاء الاستخارة.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 23,
+  "type": "choice",
+  "world": "world3",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "أذكار اليوم",
+  "question": "ماذا يفعل المسلم قبل النوم كما ورد في الحديث الصحيح؟",
+  "options": [
+   "يقرأ الإخلاص والمعوذتين وينفث في كفيه",
+   "يصلي ركعتين فقط",
+   "لا شيء مخصوص",
+   "يقرأ البقرة كلها"
+  ],
+  "answer": 0,
+  "explanation": "رواه البخاري.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 24,
+  "type": "choice",
+  "world": "world3",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "أذكار اليوم",
+  "question": "كم مرة تقرأ المعوّذتان وسورة الإخلاص في الصباح والمساء؟",
+  "options": [
+   "مرة",
+   "ثلاث مرات",
+   "عشر مرات",
+   "مئة مرة"
+  ],
+  "answer": 1,
+  "explanation": "ورد ذلك في حديث أبي داود والترمذي.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 25,
+  "type": "choice",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "فضائل الذكر",
+  "question": "بماذا يلبّي الحاج عند الإحرام؟",
+  "options": [
+   "لبيك اللهم لبيك",
+   "سبحان الله",
+   "غفرانك",
+   "الله أكبر فقط"
+  ],
+  "answer": 0,
+  "explanation": "التلبية شعار الحج.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 26,
+  "type": "choice",
+  "world": "world3",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "فضائل الذكر",
+  "question": "ماذا يُسمى الذكر الجامع الذي أوله «اللهم أنت ربي لا إله إلا أنت خلقتني»؟",
+  "options": [
+   "سيد الاستغفار",
+   "دعاء الاستخارة",
+   "دعاء السفر",
+   "دعاء القنوت"
+  ],
+  "answer": 0,
+  "explanation": "رواه البخاري.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 27,
+  "type": "truefalse",
+  "world": "world3",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "أذكار اليوم",
+  "question": "يُستحب للمسلم أن يقول «بسم الله» قبل الطعام.",
+  "answer": true,
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 28,
+  "type": "truefalse",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "فضائل الذكر",
+  "question": "«لا حول ولا قوة إلا بالله» كنز من كنوز الجنة.",
+  "answer": true,
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 29,
+  "type": "truefalse",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أذكار اليوم",
+  "question": "يقال عند الخروج من الخلاء «بسم الله».",
+  "answer": false,
+  "explanation": "الذي يقال عند الخروج منه: غفرانك.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 30,
+  "type": "truefalse",
+  "world": "world3",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "أذكار اليوم",
+  "question": "يستحب أن يقول المسلم «الحمد لله» إذا عطس.",
+  "answer": true,
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 31,
+  "type": "truefalse",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أذكار اليوم",
+  "question": "يستحب للمسلم أن يستغفر الله ثلاثًا بعد السلام من الصلاة.",
+  "answer": true,
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 32,
+  "type": "truefalse",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "فضائل الذكر",
+  "question": "لا يجوز للمسلم أن يصلي على النبي ﷺ في غير التشهد.",
+  "answer": false,
+  "explanation": "الصلاة على النبي ﷺ مستحبة في كل وقت.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 33,
+  "type": "truefalse",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أذكار اليوم",
+  "question": "آية الكرسي من الأذكار المستحبة بعد الصلاة وقبل النوم.",
+  "answer": true,
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 34,
+  "type": "truefalse",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أذكار اليوم",
+  "question": "يقال «غفرانك» عند دخول المسجد.",
+  "answer": false,
+  "explanation": "تقال عند الخروج من الخلاء.",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 35,
+  "type": "truefalse",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أذكار اليوم",
+  "question": "الاستعاذة بالله من الشيطان الرجيم تُقال عند الغضب.",
+  "answer": true,
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 36,
+  "type": "fill",
+  "world": "world3",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "أدعية قرآنية",
+  "question": "{رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ ___}",
+  "accepted": [
+   "النار"
+  ],
+  "explanation": "",
+  "reference": "سورة البقرة: ٢٠١",
+  "disputed": false
+ },
+ {
+  "id": 37,
+  "type": "fill",
+  "world": "world3",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "فضائل الذكر",
+  "question": "لا حول ولا قوة إلا ___.",
+  "accepted": [
+   "بالله"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 38,
+  "type": "fill",
+  "world": "world3",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "فضائل الذكر",
+  "question": "سبحان الله و___، سبحان الله العظيم.",
+  "accepted": [
+   "بحمده"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 39,
+  "type": "fill",
+  "world": "world3",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "فضائل الذكر",
+  "question": "لا إله إلا الله ___ لا شريك له.",
+  "accepted": [
+   "وحده"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 40,
+  "type": "fill",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أدعية قرآنية",
+  "question": "{رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ ___}",
+  "accepted": [
+   "الخاسرين"
+  ],
+  "explanation": "",
+  "reference": "سورة الأعراف: ٢٣",
+  "disputed": false
+ },
+ {
+  "id": 41,
+  "type": "fill",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أدعية قرآنية",
+  "question": "{رَبِّ اشْرَحْ لِي ___}",
+  "accepted": [
+   "صدري"
+  ],
+  "explanation": "",
+  "reference": "سورة طه: ٢٥",
+  "disputed": false
+ },
+ {
+  "id": 42,
+  "type": "fill",
+  "world": "world3",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "أدعية قرآنية",
+  "question": "{وَقُل رَّبِّ زِدْنِي ___}",
+  "accepted": [
+   "علما",
+   "علماً"
+  ],
+  "explanation": "",
+  "reference": "سورة طه: ١١٤",
+  "disputed": false
+ },
+ {
+  "id": 43,
+  "type": "fill",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أدعية قرآنية",
+  "question": "{حَسْبُنَا اللَّهُ وَنِعْمَ ___}",
+  "accepted": [
+   "الوكيل"
+  ],
+  "explanation": "",
+  "reference": "سورة آل عمران: ١٧٣",
+  "disputed": false
+ },
+ {
+  "id": 44,
+  "type": "fill",
+  "world": "world3",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "فضائل الذكر",
+  "question": "اللهم إنك ___ تحب العفو فاعف عني.",
+  "accepted": [
+   "عفو",
+   "عفوٌ"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 45,
+  "type": "fill",
+  "world": "world3",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "أذكار اليوم",
+  "question": "بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو ___ العليم.",
+  "accepted": [
+   "السميع"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 46,
+  "type": "fill",
+  "world": "world3",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "أدعية قرآنية",
+  "question": "رب اغفر لي وتب علي إنك أنت ___ الرحيم.",
+  "accepted": [
+   "التواب"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 47,
+  "type": "fill",
+  "world": "world3",
+  "level": 4,
+  "difficulty": 4,
+  "topic": "أدعية قرآنية",
+  "question": "اللهم أعني على ذكرك وشكرك وحسن ___.",
+  "accepted": [
+   "عبادتك"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 48,
+  "type": "fill",
+  "world": "world3",
+  "level": 4,
+  "difficulty": 4,
+  "topic": "أدعية قرآنية",
+  "question": "اللهم إني أعوذ بك من ___ والحزن.",
+  "accepted": [
+   "الهم"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 49,
+  "type": "text",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أذكار اليوم",
+  "question": "ماذا يقول المسلم عند الخروج من الخلاء؟",
+  "accepted": [
+   "غفرانك"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 50,
+  "type": "text",
+  "world": "world3",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "أذكار اليوم",
+  "question": "ماذا يقول من عطس؟",
+  "accepted": [
+   "الحمد لله",
+   "الحمد لله رب العالمين"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 51,
+  "type": "text",
+  "world": "world3",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "أذكار اليوم",
+  "question": "ما جواب من عطس وقال الحمد لله؟",
+  "accepted": [
+   "يرحمك الله"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 52,
+  "type": "text",
+  "world": "world3",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "أذكار اليوم",
+  "question": "ماذا يقول المسلم عند بدء الطعام؟",
+  "accepted": [
+   "بسم الله"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 53,
+  "type": "text",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "فضائل الذكر",
+  "question": "ما الذكر الذي هو كنز من كنوز الجنة؟",
+  "accepted": [
+   "لا حول ولا قوة إلا بالله"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 54,
+  "type": "text",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أذكار اليوم",
+  "question": "ماذا يقول المسلم لمن أحسن إليه؟",
+  "accepted": [
+   "جزاك الله خيرا",
+   "جزاك الله خيراً",
+   "جزاكم الله خيرا"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 55,
+  "type": "text",
+  "world": "world3",
+  "level": 2,
+  "difficulty": 2,
+  "topic": "أذكار اليوم",
+  "question": "بماذا يستعيذ المسلم عند الغضب؟",
+  "accepted": [
+   "أعوذ بالله من الشيطان الرجيم"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 56,
+  "type": "text",
+  "world": "world3",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "فضائل الذكر",
+  "question": "كم ركعة في صلاة الاستخارة؟",
+  "accepted": [
+   "ركعتان",
+   "٢",
+   "2",
+   "ركعتين"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 57,
+  "type": "order",
+  "world": "world3",
+  "level": 1,
+  "difficulty": 1,
+  "topic": "أذكار اليوم",
+  "question": "رتّب صلوات اليوم بحسب أوقاتها.",
+  "items": [
+   "الفجر",
+   "الظهر",
+   "العصر",
+   "المغرب",
+   "العشاء"
+  ],
+  "explanation": "",
+  "reference": "",
+  "disputed": false
+ },
+ {
+  "id": 58,
+  "type": "order",
+  "world": "world3",
+  "level": 3,
+  "difficulty": 3,
+  "topic": "فضائل الذكر",
+  "question": "رتّب مضامين آيات سورة الإخلاص بحسب ورودها.",
+  "items": [
+   "الله أحد",
+   "الله الصمد",
+   "لم يلد ولم يولد",
+   "لم يكن له كفوا أحد"
+  ],
+  "explanation": "",
+  "reference": "سورة الإخلاص",
+  "disputed": false
+ }
+]
